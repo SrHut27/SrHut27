@@ -4,7 +4,7 @@
 
 Desenvolvo aplicações web, automações e integrações que conectam necessidades de negócio a soluções de software sustentáveis. Minha experiência reúne **desenvolvimento de produto, visão de negócio e decisões de arquitetura**, com atenção especial à manutenção, segurança e clareza do código.
 
-[LinkedIn](https://www.linkedin.com/in/gabriel-ribeiro-de-freitas-1a24792b1/) · [Compilative / Escola em Dia](https://escolaemdia.tech/) · [E-mail](mailto:gabrielrfreitas2707@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gabriel-ribeiro-de-freitas-1a24792b1/) · [Compilative / Escola em Dia](https://escolaemdia.tech/)
 
 ---
 
@@ -64,4 +64,4 @@ At Field Control, I developed **3 automation workflows** and maintained **7 othe
 
 My graduation project, **[Compilative](https://escolaemdia.tech/)**, explores multi-tenant school management, Clean Architecture, PostgreSQL RLS and constraint-based timetable generation with backtracking and MRV.
 
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/gabriel-ribeiro-de-freitas-1a24792b1/) · [E-mail](mailto:gabrielrfreitas2707@gmail.com)
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/gabriel-ribeiro-de-freitas-1a24792b1/)
